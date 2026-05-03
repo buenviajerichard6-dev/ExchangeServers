@@ -51,9 +51,3 @@ Get-ExchangeServer | Format-Table Name,AdminDisplayVersion,ServerRole -Auto
 .\scripts\Search-MessageTracking.ps1 -Sender user@contoso.com -Start (Get-Date).AddHours(-24) -End (Get-Date)
 ```
 
-## Official Microsoft references
-
-- Exchange Management Shell overview: https://learn.microsoft.com/en-us/powershell/exchange/exchange-management-shell
-- Exchange PowerShell module reference: https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/
-- Exchange Server build numbers: https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates
-- Exchange Server supportability matrix: https://learn.microsoft.com/en-us/exchange/plan-and-deploy/supportability-matrix
